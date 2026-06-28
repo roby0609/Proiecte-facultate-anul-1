@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="mb-4">Coșul tău</h2>
+<div class="bg-white p-4 rounded shadow-sm">
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Produs</th>
+                <th>Pret/bucata</th>
+                <th>Cantitate</th>
+                <th>Subtotal</th>
+                <th>Optiuni</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for produs in produse_cos %}
+            <tr>
+                <td>{{ produs.nume }}</td>
+                
+                <td>
+                    {% if produs.pret == 0 %}
+                        {{ produs.valuta }}
+                    {% else %}
+                        {{ produs.pret }} {{ produs.valuta }}
+                    {% endif %}
+                </td>
+                
+                <td>{{ produs.cantitate }} buc</td>
+                
+                <td>
+                    {% if produs.subtotal == 0 %}
+                        {{ produs.valuta }}
+                    {% else %}
+                        {{ produs.subtotal }} {{ produs.valuta }}
+                    {% endif %}
+                </td>
+                
+                <td>
+                    <a href="/cart/remove-item?id={{ produs.id }}" class="btn btn-sm btn-danger">Șterge</a>
+                </td>
+            </tr>
+            {% else %}
+            <tr><td colspan="5">Cosul este gol. Du-te pe pagina principala!</td></tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <h3 class="mt-4">Total de plată: <span class="text-success">{{ total }} Leva</span></h3>
+    
+    {% if produse_cos %}
+    <a href="/checkout" class="btn btn-success mt-3 px-5 py-2">Spre finalizare comanda -></a>
+    {% endif %}
+</div>
+{% endblock %}

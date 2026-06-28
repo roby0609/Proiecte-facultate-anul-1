@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+    .poza-produs {
+        height: 400px; 
+        object-fit: cover; 
+    }
+</style>
+
+<h2 class="mb-4">Produsele Noastre</h2>
+<div class="row">
+    {% for produs in produse %}
+    <div class="col-md-4 mb-4">
+        <div class="card shadow-sm h-100">
+            <img src="{{ produs.imagine }}" class="card-img-top poza-produs" alt="imagine produs">
+            
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title">{{ produs.nume }}</h5>
+                <p class="card-text text-danger fs-5">
+                    {% if produs.pret == 0 %}
+                        {{ produs.valuta }}
+                    {% else %}
+                        {{ produs.pret }} {{ produs.valuta }}
+                    {% endif %}
+                </p>
+
+                <div class="mb-3">
+                    {% if produs.id == 8 or produs.id == 4 or produs.id == 7 or produs.id == 1 %}
+                        <img src="/static/recenzie.png" width="100" height="20">
+                    {% elif produs.id == 3 or produs.id == 5 %}
+                        <img src="/static/recenzie2.png" width="100" height="20">
+                    {% endif %}
+                </div>
+                
+                <button onclick="adaugaInCosAJAX('{{ produs.id }}', '{{ produs.nume }}')" class="btn btn-primary w-100 mt-auto">
+                    Adaugă în coș
+                </button>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<script>
+function adaugaInCosAJAX(idProdus, numeProdus) {
+    fetch('/cart/add-item/?id=' + idProdus)
+    .then(response => {
+        const toastEl = document.getElementById('toastAdaugare');
+        const toastBody = document.getElementById('toastMesaj');
+        toastBody.textContent = "Hâtz! Ai adăugat " + numeProdus + " în coș!";
+        
+        const toast = new bootstrap.Toast(toastEl);
+        toast.show();
+
+        let cartBadge = document.getElementById('cart-count');
+        if (cartBadge) {
+            let numarCurent = parseInt(cartBadge.innerText);
+            cartBadge.innerText = numarCurent + 1;
+        }
+    })
+    .catch(error => console.error('A aparut o eroare:', error));
+}
+</script>
+
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="bg-white p-5 rounded shadow-sm text-center">
+    <h2>Echipa de PR</h2>
+    <hr>
+    {% if mesaj %}
+        <div class="alert alert-success">{{ mesaj }}</div>
+    {% endif %}
+    <p>De ai probleme, cheama-ne pe noi:)</p>
+    <p><strong>Email:</strong> admin@magazin_de_toate.ro</p>
+    <p><strong>Telefon:</strong> 07...n-am cartela</p>
+</div>
+{% endblock %}

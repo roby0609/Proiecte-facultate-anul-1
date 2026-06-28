@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nume": "Cel mai rar Labubu din lume",
+    "pret": 999999,
+    "valuta": "Lei",
+    "imagine": "https://limitedresell.com/img/cms/Capture%20d%E2%80%99%C3%A9cran%202025-06-30%20%C3%A0%2015-07-22.png"
+  },
+  {
+    "id": 2,
+    "nume": "Tanc Panzerjäger I original din al 2-lea RM",
+    "pret": 1000000,
+    "valuta": "€",
+    "imagine": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxWRkArJU4cOcWZVM2xgRGg9U9pMS6xJwHAg&s"
+  },
+  {
+    "id": 3,
+    "nume": "Set 3 Fidget spinnere",
+    "pret": 13,
+    "valuta": "$",
+    "imagine": "https://cdn.ozone.ro/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/a/n/0736be8e57caa3e5ac2b5f30e546c530/jucarie-anti-stres-raya-toys---fidget-spinner-multicolor--asortiment-30.jpg"
+  },
+  {
+    "id": 4,
+    "nume": "Lenjerie de pat personalizata cu regele",
+    "pret": 1,
+    "valuta": "Bitcoin",
+    "imagine": "https://img.joomcdn.net/7daee16158fac22817fd1666b3b15d91cc070006_original.jpeg"
+  },
+  {
+    "id": 5,
+    "nume": "CD Netscape Navigator",
+    "pret": 500,
+    "valuta": "£",
+    "imagine": "https://archive.org/download/netscape-navigator-3.0-personal-edition/netscape-navigator-3.0-personal-edition.png"
+  },
+  {
+    "id": 6,
+    "nume": "Golf 4 nou nout, nu bate nu troncane",
+    "pret": 2,
+    "valuta": "bete jumate oferta doar pentru tine",
+    "imagine": "https://www.pieseauto.ro/poze/carenaj-aparatori-noroi-fata-vw-golf-4-2000-break/carenaj-aparatori-noroi-fata-vw-golf-4-2000-break-28f1af1c4c330613fe-0-0-0-0-0.jpg"
+  },
+  {
+    "id": 7,
+    "nume": "Legatura patrunjel",
+    "pret": 0,
+    "valuta": "patrujdă bani",
+    "imagine": "https://www.aprozarulvirtual.ro/upload/products/default/180396994821cf018132d618a1177131.jpg"
+  },
+  {
+    "id": 8,
+    "nume": "Capibara de inchiriat pentru petreceri",
+    "pret": 20,
+    "valuta": "Lei/ora",
+    "imagine": "https://thumbs.dreamstime.com/b/capybara-celebrating-sunglasses-party-hat-colorful-balloons-car-364076551.jpg"
+  }
+]
